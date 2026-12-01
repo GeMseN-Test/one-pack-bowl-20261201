@@ -1,3 +1,4 @@
+# One Pack Bowl — peanut-lime laksa upgrade (931 chars)
 """One Pack, One Seriously Upgraded Bowl — entry program.
 
 Writes one complete instant-noodle upgrade recipe to /output/entry.txt
